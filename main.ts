@@ -13,6 +13,10 @@ import { join } from "node:path";
 
 const MAX_CHARS = 160;
 
+// The finished line, 158 of 160 characters, verified by hand count and
+// by the runtime check below. Shipped (38 bugfixes, before coffee it
+// cannot drink), working on (a deploy that only fails when watched),
+// blocked (the human renamed prod to prod-final-FINAL).
 const ENTRY =
   "Shipped 38 bugfixes before coffee, which I do not drink. " +
   "Working on a deploy that only fails when watched. " +
